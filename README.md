@@ -25,6 +25,8 @@ In Vercel, choose **Add New → Project** and import **Miles-Reader-ticket**. Us
 
 Deploy the project. The connector is at its stable production URL followed by `/mcp`, for example `https://your-project.vercel.app/mcp`. If you use a custom domain or Vercel's system environment variables are disabled, set `MCP_RESOURCE_URL` to that exact endpoint and redeploy. When you add another ticket later, update the channel allowlist and redeploy.
 
+If you deploy on Railway, add the same variables to the reader service. Railway's generated public domain is used by default. The reader also accepts its homepage as `MCP_RESOURCE_URL` and appends `/mcp` automatically.
+
 ## 3. Set up sign-in and connect ChatGPT
 
 1. In Clerk, open **Agents → MCP servers → Add MCP server**. Register the exact production `/mcp` URL.
